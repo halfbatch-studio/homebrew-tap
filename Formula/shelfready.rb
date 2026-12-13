@@ -2,8 +2,8 @@
 class Shelfready < Formula
   desc "Get iOS apps ready for the App Store: legal pages, privacy truth, go-live checklist"
   homepage "https://shelfready.dev"
-  url "https://registry.npmjs.org/shelfready/-/shelfready-0.4.1.tgz"
-  sha256 "93b55e4a853713483c8f83058ff927914360817ee0d84f1f4a68eb10afc79daf"
+  url "https://registry.npmjs.org/shelfready/-/shelfready-0.5.0.tgz"
+  sha256 "43be147715856558ba866565c0c6c519e3a58a3ea1ebc70a60b6dca8ef7cd1d6"
   license "Apache-2.0"
 
   depends_on "node"
